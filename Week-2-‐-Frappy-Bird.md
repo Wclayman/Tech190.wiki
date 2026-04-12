@@ -1,0 +1,1 @@
+The first problem I encountered was with the Input style. When I would load the game, it would not allow the space button to add velocity. I scrolled through the youtube comments and one said to adjust the input style to both and that seemed to fix it.
